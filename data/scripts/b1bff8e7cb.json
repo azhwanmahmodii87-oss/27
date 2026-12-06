@@ -1,0 +1,37 @@
+{
+  "news": {
+    "id": "b1bff8e7cb",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "published": "2026-12-05T09:00:00+00:00",
+    "sources": [
+      "OpenAI"
+    ],
+    "source_links": [
+      {
+        "source": "OpenAI",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      }
+    ],
+    "status": "official",
+    "score": 32
+  },
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "scenes": [
+    {
+      "narration": "Tech news you need to know. Joint statement from OpenAI and Anthropic on recent advances in cryptography.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "This was announced by OpenAI.",
+      "search": "artificial intelligence data center"
+    }
+  ],
+  "method": "template"
+}
