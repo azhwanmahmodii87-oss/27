@@ -1,0 +1,45 @@
+{
+  "news": {
+    "id": "2eb73a0d4f",
+    "title": "AI safety can’t wait—We need bold action now to protect the public",
+    "summary": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI’s promise is enormous. From... The post AI safety can’t wait",
+    "source": "Microsoft Blog",
+    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+    "published": "2026-12-08T12:00:02+00:00",
+    "sources": [
+      "Microsoft Blog"
+    ],
+    "source_links": [
+      {
+        "source": "Microsoft Blog",
+        "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+      }
+    ],
+    "status": "official",
+    "score": 48
+  },
+  "title": "AI safety can’t wait—We need bold action now to protect the public",
+  "scenes": [
+    {
+      "narration": "Tech news you need to know. AI safety can’t wait—We need bold action now to protect the public.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "AI must remain under human control.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "Put simply, technology is moving faster than our collective ability to keep the public safe.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "This was announced by Microsoft Blog.",
+      "search": "artificial intelligence data center"
+    }
+  ],
+  "method": "template"
+}
