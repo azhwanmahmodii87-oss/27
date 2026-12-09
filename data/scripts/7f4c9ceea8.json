@@ -1,0 +1,37 @@
+{
+  "news": {
+    "id": "7f4c9ceea8",
+    "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+    "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
+    "source": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
+    "published": "2026-12-09T17:00:00+00:00",
+    "sources": [
+      "Google Blog"
+    ],
+    "source_links": [
+      {
+        "source": "Google Blog",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/"
+      }
+    ],
+    "status": "official",
+    "score": 56
+  },
+  "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science",
+  "scenes": [
+    {
+      "narration": "Tech news you need to know. Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "This was announced by Google Blog.",
+      "search": "artificial intelligence data center"
+    }
+  ],
+  "method": "template"
+}
