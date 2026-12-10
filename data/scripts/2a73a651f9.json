@@ -1,0 +1,45 @@
+{
+  "news": {
+    "id": "2a73a651f9",
+    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+    "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
+    "source": "NVIDIA Blog",
+    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+    "published": "2026-12-10T17:00:35+00:00",
+    "sources": [
+      "NVIDIA Blog"
+    ],
+    "source_links": [
+      {
+        "source": "NVIDIA Blog",
+        "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
+      }
+    ],
+    "status": "official",
+    "score": 48
+  },
+  "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+  "scenes": [
+    {
+      "narration": "Tech news you need to know. Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "Developers direct AI agents through […]",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "This was announced by NVIDIA Blog.",
+      "search": "artificial intelligence data center"
+    }
+  ],
+  "method": "template"
+}
