@@ -1,0 +1,37 @@
+{
+  "news": {
+    "id": "c0c324f949",
+    "title": "Introducing GPT‑6.3 Astra",
+    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "published": "2026-12-11T19:00:00+00:00",
+    "sources": [
+      "OpenAI"
+    ],
+    "source_links": [
+      {
+        "source": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      }
+    ],
+    "status": "official",
+    "score": 40
+  },
+  "title": "Introducing GPT‑6.3 Astra",
+  "scenes": [
+    {
+      "narration": "Tech news you need to know. Introducing GPT‑6.3 Astra.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "This was announced by OpenAI.",
+      "search": "artificial intelligence data center"
+    }
+  ],
+  "method": "template"
+}
