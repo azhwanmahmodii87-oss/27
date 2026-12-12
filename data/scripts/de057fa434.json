@@ -1,0 +1,41 @@
+{
+  "news": {
+    "id": "de057fa434",
+    "title": "Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
+    "summary": "Play indie hits like Dispatch and REPLACED on Google Play and Googlebook with cross-device saves. Get the details and pre-register today.",
+    "source": "Google Blog",
+    "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
+    "published": "2026-12-11T03:00:00+00:00",
+    "sources": [
+      "Google Blog"
+    ],
+    "source_links": [
+      {
+        "source": "Google Blog",
+        "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/"
+      }
+    ],
+    "status": "official",
+    "score": 32
+  },
+  "title": "Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices",
+  "scenes": [
+    {
+      "narration": "Tech news you need to know. Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
+      "search": "futuristic technology"
+    },
+    {
+      "narration": "Play indie hits like Dispatch and REPLACED on Google Play and Googlebook with cross-device saves.",
+      "search": "futuristic technology"
+    },
+    {
+      "narration": "Get the details and pre-register today.",
+      "search": "futuristic technology"
+    },
+    {
+      "narration": "This was announced by Google Blog.",
+      "search": "futuristic technology"
+    }
+  ],
+  "method": "template"
+}
