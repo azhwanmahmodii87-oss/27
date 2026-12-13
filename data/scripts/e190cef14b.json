@@ -1,0 +1,42 @@
+{
+  "news": {
+    "id": "e190cef14b",
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "published": "2026-12-13T15:00:00+00:00",
+    "sources": [
+      "TechCrunch",
+      "The Verge"
+    ],
+    "source_links": [
+      {
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+      },
+      {
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+      }
+    ],
+    "status": "confirmed",
+    "score": 56
+  },
+  "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+  "scenes": [
+    {
+      "narration": "Tech news you need to know. Researchers found that video games like Tetris can hinder AI cyberattacks.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "This story was reported by TechCrunch and The Verge.",
+      "search": "artificial intelligence data center"
+    }
+  ],
+  "method": "template"
+}
