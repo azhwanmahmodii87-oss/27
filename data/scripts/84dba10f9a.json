@@ -1,0 +1,42 @@
+{
+  "news": {
+    "id": "84dba10f9a",
+    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+    "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+    "published": "2026-12-14T19:32:28+00:00",
+    "sources": [
+      "TechCrunch",
+      "The Verge"
+    ],
+    "source_links": [
+      {
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+      },
+      {
+        "source": "The Verge",
+        "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+      }
+    ],
+    "status": "confirmed",
+    "score": 64
+  },
+  "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+  "scenes": [
+    {
+      "narration": "Tech news you need to know. Apple says Siri Recap and Live Rewind won’t ship with its latest software update.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "This story was reported by TechCrunch and The Verge.",
+      "search": "artificial intelligence data center"
+    }
+  ],
+  "method": "template"
+}
