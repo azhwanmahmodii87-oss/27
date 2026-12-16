@@ -1,0 +1,37 @@
+{
+  "news": {
+    "id": "6be14e9bf2",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "published": "2026-12-16T00:00:00+00:00",
+    "sources": [
+      "OpenAI"
+    ],
+    "source_links": [
+      {
+        "source": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+      }
+    ],
+    "status": "official",
+    "score": 40
+  },
+  "title": "How Deutsche Telekom turns conversation into connection",
+  "scenes": [
+    {
+      "narration": "Tech news you need to know. How Deutsche Telekom turns conversation into connection.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "This was announced by OpenAI.",
+      "search": "artificial intelligence data center"
+    }
+  ],
+  "method": "template"
+}
