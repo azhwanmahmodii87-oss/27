@@ -1,0 +1,37 @@
+{
+  "news": {
+    "id": "41ccd4d8be",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "summary": "A blue background with text reading: \"Gemini Decision 2\"",
+    "source": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "published": "2026-12-15T21:00:00+00:00",
+    "sources": [
+      "Google Blog"
+    ],
+    "source_links": [
+      {
+        "source": "Google Blog",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+      }
+    ],
+    "status": "official",
+    "score": 40
+  },
+  "title": "Gemini Decision 2: A frontier decision model",
+  "scenes": [
+    {
+      "narration": "Tech news you need to know. Gemini Decision 2: A frontier decision model.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "A blue background with text reading: \"Gemini Decision 2\"",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "This was announced by Google Blog.",
+      "search": "artificial intelligence data center"
+    }
+  ],
+  "method": "template"
+}
