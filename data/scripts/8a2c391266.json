@@ -1,0 +1,37 @@
+{
+  "news": {
+    "id": "8a2c391266",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "published": "2026-12-17T00:00:00+00:00",
+    "sources": [
+      "OpenAI"
+    ],
+    "source_links": [
+      {
+        "source": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/perfectted"
+      }
+    ],
+    "status": "official",
+    "score": 40
+  },
+  "title": "PerfectTed is making AI everyone’s advantage",
+  "scenes": [
+    {
+      "narration": "Tech news you need to know. PerfectTed is making AI everyone’s advantage.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "This was announced by OpenAI.",
+      "search": "artificial intelligence data center"
+    }
+  ],
+  "method": "template"
+}

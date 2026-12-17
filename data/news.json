@@ -1,17 +1,55 @@
 {
-  "generated_at": "2026-12-16T15:41:38.163254+00:00",
+  "generated_at": "2026-12-17T11:19:03.505674+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "errors": [],
-  "count": 124,
+  "count": 117,
   "items": [
+    {
+      "id": "69d4065f87",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "published": "2026-12-17T09:40:09+00:00",
+      "sources": [
+        "MIT Technology Review"
+      ],
+      "source_links": [
+        {
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+        }
+      ],
+      "status": "unverified",
+      "score": 56
+    },
+    {
+      "id": "b1f4658d28",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "source": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T03:28:01+00:00",
+      "sources": [
+        "BBC Technology"
+      ],
+      "source_links": [
+        {
+          "source": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "status": "unverified",
+      "score": 56
+    },
     {
       "id": "c96ca3beac",
       "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
       "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
       "source": "BBC Technology",
       "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T14:46:00+00:00",
+      "published": "2026-12-17T01:19:32+00:00",
       "sources": [
         "BBC Technology"
       ],
@@ -22,7 +60,7 @@
         }
       ],
       "status": "unverified",
-      "score": 64
+      "score": 56
     },
     {
       "id": "c3603d8fb8",
@@ -41,45 +79,83 @@
         }
       ],
       "status": "unverified",
-      "score": 64
-    },
-    {
-      "id": "0acfb37a3e",
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "published": "2026-12-16T13:13:06+00:00",
-      "sources": [
-        "The Verge"
-      ],
-      "source_links": [
-        {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
-        }
-      ],
-      "status": "unverified",
-      "score": 64
-    },
-    {
-      "id": "8dbf03c371",
-      "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
-      "summary": "You know what I haven't heard Siri say in my home lately? \"I found some web results. I can show them if you ask again from your iPhone.\" With the launch of iOS 27.3 this week, Siri AI is finally on the HomePod Mini 2, and the unofficial tagline of Apple's smart speaker may be […]",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
-      "published": "2026-12-16T13:00:00+00:00",
-      "sources": [
-        "The Verge"
-      ],
-      "source_links": [
-        {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on"
-        }
-      ],
-      "status": "unverified",
       "score": 56
+    },
+    {
+      "id": "a8f0cb0f79",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "published": "2026-12-17T11:00:00+00:00",
+      "sources": [
+        "MIT Technology Review"
+      ],
+      "source_links": [
+        {
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
+        }
+      ],
+      "status": "unverified",
+      "score": 48
+    },
+    {
+      "id": "00a708894a",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "source": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T00:18:13+00:00",
+      "sources": [
+        "BBC Technology"
+      ],
+      "source_links": [
+        {
+          "source": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "status": "unverified",
+      "score": 48
+    },
+    {
+      "id": "9dfcc1209e",
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "source": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T21:15:58+00:00",
+      "sources": [
+        "BBC Technology"
+      ],
+      "source_links": [
+        {
+          "source": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "status": "unverified",
+      "score": 48
+    },
+    {
+      "id": "10575c5d11",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "published": "2026-12-16T22:01:11+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+        }
+      ],
+      "status": "unverified",
+      "score": 48
     },
     {
       "id": "994a0ab97e",
@@ -98,15 +174,53 @@
         }
       ],
       "status": "unverified",
-      "score": 56
+      "score": 48
+    },
+    {
+      "id": "a234d44338",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "source": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T11:04:38+00:00",
+      "sources": [
+        "BBC Technology"
+      ],
+      "source_links": [
+        {
+          "source": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "d2dd4c54db",
+      "title": "A company has been hacked and my data has been stolen - what should I do?",
+      "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+      "source": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T10:07:16+00:00",
+      "sources": [
+        "BBC Technology"
+      ],
+      "source_links": [
+        {
+          "source": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
     },
     {
       "id": "eccb4ce342",
       "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
       "source": "BBC Technology",
       "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T14:30:12+00:00",
+      "published": "2026-12-17T02:23:09+00:00",
       "sources": [
         "BBC Technology"
       ],
@@ -117,7 +231,7 @@
         }
       ],
       "status": "unverified",
-      "score": 48
+      "score": 40
     },
     {
       "id": "b449d5f44b",
@@ -136,7 +250,7 @@
         }
       ],
       "status": "unverified",
-      "score": 48
+      "score": 40
     },
     {
       "id": "df63756234",
@@ -155,7 +269,7 @@
         }
       ],
       "status": "unverified",
-      "score": 48
+      "score": 40
     },
     {
       "id": "fea08ef950",
@@ -174,26 +288,7 @@
         }
       ],
       "status": "unverified",
-      "score": 48
-    },
-    {
-      "id": "7f38427ef3",
-      "title": "Introducing AI @ Work",
-      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having…",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-      "published": "2026-12-16T10:00:00+00:00",
-      "sources": [
-        "MIT Technology Review"
-      ],
-      "source_links": [
-        {
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
-        }
-      ],
-      "status": "unverified",
-      "score": 48
+      "score": 40
     },
     {
       "id": "c1bd7a49c7",
@@ -212,45 +307,254 @@
         }
       ],
       "status": "unverified",
-      "score": 48
+      "score": 40
     },
     {
-      "id": "3029f9f8e3",
-      "title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
-      "summary": "Austin, Texas-based autonomous vehicle startup Avride, which traces its roots to Russian tech giant Yandex, has expanded its delivery robot fleet to cover the entirety of Jersey City, New Jersey - the first citywide deployment of its kind in the US. For several years, delivery robots have been confined to isolated, geofenced neighborhood zones and […]",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
-      "published": "2026-12-16T14:00:00+00:00",
-      "sources": [
-        "The Verge"
-      ],
-      "source_links": [
-        {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion"
-        }
-      ],
-      "status": "unverified",
-      "score": 48
-    },
-    {
-      "id": "fdb81b43b1",
-      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
+      "id": "9139fee92f",
+      "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
       "source": "Wired",
-      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
-      "published": "2026-12-16T11:00:00+00:00",
+      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+      "published": "2026-12-17T10:00:00+00:00",
       "sources": [
         "Wired"
       ],
       "source_links": [
         {
           "source": "Wired",
-          "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/"
+          "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/"
         }
       ],
       "status": "unverified",
-      "score": 48
+      "score": 40
+    },
+    {
+      "id": "c38a617734",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "published": "2026-12-17T01:09:22+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "4bcdeeb9e4",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "published": "2026-12-17T00:21:58+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "8a2c391266",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "published": "2026-12-17T00:00:00+00:00",
+      "sources": [
+        "OpenAI"
+      ],
+      "source_links": [
+        {
+          "source": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/perfectted"
+        }
+      ],
+      "status": "official",
+      "score": 40
+    },
+    {
+      "id": "ab2032d19a",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "published": "2026-12-16T20:38:07+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "4361230b17",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "published": "2026-12-16T18:30:00+00:00",
+      "sources": [
+        "The Verge"
+      ],
+      "source_links": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "37db0f60ec",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "published": "2026-12-16T18:20:59+00:00",
+      "sources": [
+        "The Verge"
+      ],
+      "source_links": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "c7854fa3d8",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "published": "2026-12-16T18:00:00+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "f889f408bc",
+      "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "summary": "Google launches Outbreak Resilience, using Earth AI to help health teams predict disease threats and track outbreaks. Get the details.",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
+      "published": "2026-12-16T18:00:00+00:00",
+      "sources": [
+        "Google Blog"
+      ],
+      "source_links": [
+        {
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/"
+        }
+      ],
+      "status": "official",
+      "score": 40
+    },
+    {
+      "id": "1b27466882",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "published": "2026-12-16T17:49:10+00:00",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_links": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "4eb2823f46",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "published": "2026-12-16T17:39:53+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "755256bbaf",
+      "title": "Generate more AI videos in Google Vids through January 31",
+      "summary": "Generate up to 25 free AI videos in Google Vids through January 31 using Omni and Lyria models. See what's new and start creating.",
+      "source": "Google Blog",
+      "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+      "published": "2026-12-16T17:00:00+00:00",
+      "sources": [
+        "Google Blog"
+      ],
+      "source_links": [
+        {
+          "source": "Google Blog",
+          "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/"
+        }
+      ],
+      "status": "official",
+      "score": 40
+    },
+    {
+      "id": "86c4ccb9aa",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "published": "2026-12-16T16:33:19+00:00",
+      "sources": [
+        "The Verge"
+      ],
+      "source_links": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
     },
     {
       "id": "1d4b483894",
@@ -269,7 +573,26 @@
         }
       ],
       "status": "unverified",
-      "score": 40
+      "score": 32
+    },
+    {
+      "id": "7f38427ef3",
+      "title": "Introducing AI @ Work",
+      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having…",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "published": "2026-12-16T10:00:00+00:00",
+      "sources": [
+        "MIT Technology Review"
+      ],
+      "source_links": [
+        {
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
     },
     {
       "id": "b072d32be8",
@@ -288,7 +611,7 @@
         }
       ],
       "status": "unverified",
-      "score": 40
+      "score": 32
     },
     {
       "id": "5e91da1b5f",
@@ -307,7 +630,7 @@
         }
       ],
       "status": "unverified",
-      "score": 40
+      "score": 32
     },
     {
       "id": "108979a285",
@@ -326,7 +649,7 @@
         }
       ],
       "status": "unverified",
-      "score": 40
+      "score": 32
     },
     {
       "id": "4fe0d1b4a3",
@@ -345,444 +668,7 @@
         }
       ],
       "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "6af54e270f",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "published": "2026-12-15T08:24:23+00:00",
-      "sources": [
-        "MIT Technology Review"
-      ],
-      "source_links": [
-        {
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "ef9a3c8559",
-      "title": "Will the Nvidia scandal help rival chip makers?",
-      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-      "source": "BBC Technology",
-      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T00:03:13+00:00",
-      "sources": [
-        "BBC Technology"
-      ],
-      "source_links": [
-        {
-          "source": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "3d481577cb",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "published": "2026-12-16T15:34:04+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "cfc0500881",
-      "title": "Orange Collective has a new playbook for AI-native venture capital",
-      "summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
-      "published": "2026-12-16T15:15:05+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "35497cc950",
-      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-      "published": "2026-12-16T15:14:56+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "cff9985649",
-      "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
-      "summary": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth over $200 million at retail. However, the reports didn't specify what […]",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
-      "published": "2026-12-16T14:59:53+00:00",
-      "sources": [
-        "The Verge"
-      ],
-      "source_links": [
-        {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "d7696a69cd",
-      "title": "Everyone's pivoting to military space—except this deep space startup",
-      "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-      "published": "2026-12-16T14:43:16+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "349d9797a2",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "published": "2026-12-16T14:00:00+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "f65c3995f3",
-      "title": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
-      "summary": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes happening next year. As part of the agreement, Meta will significantly limit how teens can use its platforms. Beginning Wednesday, children on Instagram and […]",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
-      "published": "2026-12-16T13:30:00+00:00",
-      "sources": [
-        "The Verge"
-      ],
-      "source_links": [
-        {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "b5db9c49b4",
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "published": "2026-12-16T13:00:00+00:00",
-      "sources": [
-        "The Verge"
-      ],
-      "source_links": [
-        {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "fc3e586936",
-      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-      "published": "2026-12-16T12:15:53+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "c0abac5ae8",
-      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-      "summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-      "published": "2026-12-16T11:45:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "3c602b7d58",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "summary": "Muse app will be available only on iOS in India at launch",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "published": "2026-12-16T03:42:00+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "6be14e9bf2",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "published": "2026-12-16T00:00:00+00:00",
-      "sources": [
-        "OpenAI"
-      ],
-      "source_links": [
-        {
-          "source": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
-        }
-      ],
-      "status": "official",
-      "score": 40
-    },
-    {
-      "id": "a6bb8a75fa",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "published": "2026-12-15T21:34:10+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "f219e5fcc5",
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "published": "2026-12-15T20:28:45+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "2ea3482d99",
-      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-      "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "published": "2026-12-15T18:00:31+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "a1884bad00",
-      "title": "A more helpful creative agent in Google Flow",
-      "summary": "a video showing the flow launch film",
-      "source": "Google Blog",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "published": "2026-12-15T18:00:00+00:00",
-      "sources": [
-        "Google Blog"
-      ],
-      "source_links": [
-        {
-          "source": "Google Blog",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
-        }
-      ],
-      "status": "official",
-      "score": 40
-    },
-    {
-      "id": "42d1491982",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "published": "2026-12-15T18:00:00+00:00",
-      "sources": [
-        "OpenAI"
-      ],
-      "source_links": [
-        {
-          "source": "OpenAI",
-          "url": "https://openai.com/index/dynamic-weird-machine-programming"
-        }
-      ],
-      "status": "official",
-      "score": 40
-    },
-    {
-      "id": "3b96dbacd0",
-      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
-      "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
-      "published": "2026-12-15T16:50:53+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "c024c6bbff",
-      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
-      "summary": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
-      "published": "2026-12-15T16:07:47+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "7e7c8e5834",
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "published": "2026-12-15T15:11:14+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "c2cd871157",
-      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-      "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-      "published": "2026-12-15T10:00:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
+      "score": 32
     },
     {
       "id": "1c09de0694",
@@ -798,25 +684,6 @@
         {
           "source": "BBC Technology",
           "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "status": "unverified",
-      "score": 32
-    },
-    {
-      "id": "c6f4e5660e",
-      "title": "Dangerous AI incident could be weeks away, warns PM",
-      "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-      "source": "BBC Technology",
-      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T13:21:46+00:00",
-      "sources": [
-        "BBC Technology"
-      ],
-      "source_links": [
-        {
-          "source": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "status": "unverified",
@@ -842,220 +709,524 @@
       "score": 32
     },
     {
-      "id": "dc03bb3fa2",
-      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
-      "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
-      "source": "BBC Technology",
-      "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T10:00:20+00:00",
+      "id": "f0ece8c692",
+      "title": "Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think",
+      "summary": "I’ve tested every version of the Dell XPS 13 and MacBook Air to see how they stack up.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/dell-xps-13-vs-macbook-air/",
+      "published": "2026-12-17T11:15:00+00:00",
       "sources": [
-        "BBC Technology"
+        "Wired"
       ],
       "source_links": [
         {
-          "source": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss"
+          "source": "Wired",
+          "url": "https://www.wired.com/story/dell-xps-13-vs-macbook-air/"
         }
       ],
       "status": "unverified",
       "score": 32
     },
     {
-      "id": "d06cc06af4",
-      "title": "We might be easier to clone than we think",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "published": "2026-12-14T18:07:49+00:00",
+      "id": "3faf664146",
+      "title": "‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing",
+      "summary": "Dune Messiah, described by Denis Villeneuve as the inspiration for his film, is terrible. Thankfully, Dune: Part Three fulfills the book’s promise better than author Frank Herbert ever could.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/",
+      "published": "2026-12-17T11:00:00+00:00",
       "sources": [
-        "MIT Technology Review"
+        "Wired"
       ],
       "source_links": [
         {
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+          "source": "Wired",
+          "url": "https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/"
         }
       ],
       "status": "unverified",
       "score": 32
     },
     {
-      "id": "1584a3b9a0",
-      "title": "UK must build more data centres to support AI, says ex-PM Blair",
-      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
-      "source": "BBC Technology",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T15:57:56+00:00",
+      "id": "df3f4aeaab",
+      "title": "Home Depot Promo Codes: 30% Off in December 2026",
+      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/home-depot-promo-code/",
+      "published": "2026-12-17T06:00:00+00:00",
       "sources": [
-        "BBC Technology"
+        "Wired"
       ],
       "source_links": [
         {
-          "source": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss"
+          "source": "Wired",
+          "url": "https://www.wired.com/story/home-depot-promo-code/"
         }
       ],
       "status": "unverified",
       "score": 32
     },
     {
-      "id": "2fe20c26d8",
-      "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
-      "summary": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI. If you haven’t purchased it yet because you were waiting on a deal, well, there’s a small one available at Amazon that matches Costco’s members-only pricing […]",
+      "id": "3250f010f8",
+      "title": "Dermstore Coupons: 25% Off for December 2026",
+      "summary": "Score major savings on premium skincare, hair care, and cosmetics with these verified Dermstore discount codes and rewards offers.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/dermstore-promo-code/",
+      "published": "2026-12-17T06:00:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/dermstore-promo-code/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "d95d1bf78b",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "published": "2026-12-17T04:53:24+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "f3c11c1c1b",
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "published": "2026-12-17T01:25:21+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "163291c9fb",
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+      "published": "2026-12-16T22:30:49+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "8eb88909eb",
+      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+      "published": "2026-12-16T21:51:20+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "3ce75b8df9",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "published": "2026-12-16T20:48:54+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "ed79732ae0",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "published": "2026-12-16T20:45:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "385e44c607",
+      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+      "published": "2026-12-16T20:40:08+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "25f3f889e8",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "published": "2026-12-16T20:40:00+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "04f91e4bc1",
+      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time […]",
       "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
-      "published": "2026-12-16T15:09:30+00:00",
+      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "published": "2026-12-16T20:21:56+00:00",
       "sources": [
         "The Verge"
       ],
       "source_links": [
         {
           "source": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale"
+          "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
         }
       ],
       "status": "unverified",
       "score": 32
     },
     {
-      "id": "e1c1addf80",
-      "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
-      "summary": "A day after Motorola shared our first official look at the Razr Flex and confirmed the wide foldable would debut at CES 2027 next month, the France-based retailer Fnac has listed the phone early revealing most of its specs, as spotted by WinFuture. The Razr Flex features a 6.92-inch foldable AMOLED display with a resolution […]",
+      "id": "1f046cf38f",
+      "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+      "summary": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
+      "source": "Google Blog",
+      "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+      "published": "2026-12-16T20:00:00+00:00",
+      "sources": [
+        "Google Blog"
+      ],
+      "source_links": [
+        {
+          "source": "Google Blog",
+          "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/"
+        }
+      ],
+      "status": "official",
+      "score": 32
+    },
+    {
+      "id": "59f23b80ee",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "published": "2026-12-16T18:47:34+00:00",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_links": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "13b06f51df",
+      "title": "Even Apple can’t make ‘health age’ a good idea",
+      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026. We'll be back with a special CES issue on January 8th. Opt in for Optimizer here. Last week, […]",
       "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
-      "published": "2026-12-16T14:30:39+00:00",
+      "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+      "published": "2026-12-16T18:00:00+00:00",
       "sources": [
         "The Verge"
       ],
       "source_links": [
         {
           "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak"
+          "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app"
         }
       ],
       "status": "unverified",
       "score": 32
     },
     {
-      "id": "ce0ba89f5e",
-      "title": "Playdate is getting a $30 price cut",
-      "summary": "Panic is doing something unusual in this era of price hikes: It's making hardware cheaper. On Wednesday, the company announced that it's cutting the price of the Playdate, its quirky yellow handheld with a crank, from $229 to $199. The Playdate, after being out of stock for months, is also available to buy again in […]",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
+      "id": "c198d446d0",
+      "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+      "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+      "published": "2026-12-16T17:17:57+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "820a75a582",
+      "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+      "summary": "Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+      "published": "2026-12-16T17:00:00+00:00",
+      "sources": [
+        "Google Blog"
+      ],
+      "source_links": [
+        {
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/"
+        }
+      ],
+      "status": "official",
+      "score": 32
+    },
+    {
+      "id": "53190c49c2",
+      "title": "Providing schools and parents controls for AI products",
+      "summary": "We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students.",
+      "source": "Google Blog",
+      "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+      "published": "2026-12-16T16:16:00+00:00",
+      "sources": [
+        "Google Blog"
+      ],
+      "source_links": [
+        {
+          "source": "Google Blog",
+          "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+        }
+      ],
+      "status": "official",
+      "score": 32
+    },
+    {
+      "id": "d064e12496",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Gemini Titanium logo on a metallic blue background",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "published": "2026-12-16T16:00:00+00:00",
+      "sources": [
+        "Google Blog"
+      ],
+      "source_links": [
+        {
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        }
+      ],
+      "status": "official",
+      "score": 32
+    },
+    {
+      "id": "82ec442a99",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "published": "2026-12-16T15:54:58+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "9754bac6f3",
+      "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+      "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
+      "published": "2026-12-16T15:43:42+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "35497cc950",
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "published": "2026-12-16T15:14:56+00:00",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_links": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "d7696a69cd",
+      "title": "Everyone's pivoting to military space—except this deep space startup",
+      "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+      "published": "2026-12-16T14:43:16+00:00",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_links": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "1504441c05",
+      "title": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop",
+      "summary": "Boost campaign ROI with 2026 Google Marketing Platform launches, including Commerce Media Suite and Gemini tools. See what's new.",
+      "source": "Google Blog",
+      "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
       "published": "2026-12-16T14:00:00+00:00",
       "sources": [
-        "The Verge"
+        "Google Blog"
       ],
       "source_links": [
         {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/games/1057147/panic-playdate-price-cut"
+          "source": "Google Blog",
+          "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/"
+        }
+      ],
+      "status": "official",
+      "score": 32
+    },
+    {
+      "id": "fc3e586936",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "published": "2026-12-16T12:15:53+00:00",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_links": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
         }
       ],
       "status": "unverified",
       "score": 32
     },
     {
-      "id": "9f0ac26e91",
-      "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
-      "summary": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.",
+      "id": "c0abac5ae8",
+      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+      "summary": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
       "source": "Wired",
-      "url": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
-      "published": "2026-12-16T13:57:42+00:00",
+      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+      "published": "2026-12-16T11:45:00+00:00",
       "sources": [
         "Wired"
       ],
       "source_links": [
         {
           "source": "Wired",
-          "url": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/"
+          "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/"
         }
       ],
       "status": "unverified",
       "score": 32
     },
     {
-      "id": "3914957cff",
-      "title": "Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’",
-      "summary": "Post-credits scenes and stingers are an integral part of the Marvel cinematic experience, but that's about to change with Avengers: Doomsday. Citing confirmation from a Disney representative, IGN reports that Avengers: Doomsday's post-credits scene will only be shown in Infinity Vision screenings of the film - a format limited to around 5,500 screens as of […]",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision",
-      "published": "2026-12-16T12:50:16+00:00",
-      "sources": [
-        "The Verge"
-      ],
-      "source_links": [
-        {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision"
-        }
-      ],
-      "status": "unverified",
-      "score": 32
-    },
-    {
-      "id": "f6240e7535",
-      "title": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
-      "summary": "The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study.",
+      "id": "fdb81b43b1",
+      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
       "source": "Wired",
-      "url": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/",
-      "published": "2026-12-16T12:00:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/"
-        }
-      ],
-      "status": "unverified",
-      "score": 32
-    },
-    {
-      "id": "f99a9c9cb8",
-      "title": "I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)",
-      "summary": "These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally.",
-      "source": "Wired",
-      "url": "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/",
-      "published": "2026-12-16T11:33:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/"
-        }
-      ],
-      "status": "unverified",
-      "score": 32
-    },
-    {
-      "id": "76e59e3f59",
-      "title": "Lectric XP Lite3 Review: Beginner-First",
-      "summary": "I’d never ridden an ebike before this one, and now I never want to go back.",
-      "source": "Wired",
-      "url": "https://www.wired.com/review/lectric-xp-lite-3/",
-      "published": "2026-12-16T11:15:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/review/lectric-xp-lite-3/"
-        }
-      ],
-      "status": "unverified",
-      "score": 32
-    },
-    {
-      "id": "3aea493a06",
-      "title": "The Best Smart Bird Feeders for Backyard Birding (2026)",
-      "summary": "These devices come with cameras and connected apps to let you see and learn about the birds in your neighborhood.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/best-smart-bird-feeders/",
+      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
       "published": "2026-12-16T11:00:00+00:00",
       "sources": [
         "Wired"
@@ -1063,189 +1234,56 @@
       "source_links": [
         {
           "source": "Wired",
-          "url": "https://www.wired.com/story/best-smart-bird-feeders/"
+          "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/"
         }
       ],
       "status": "unverified",
       "score": 32
     },
     {
-      "id": "0f74cbf182",
-      "title": "Best Laptop Deals (2026): 5 Winners I’ve Tested Myself",
-      "summary": "Whether it’s a MacBook or budget Windows device, these laptop deals take hundreds off the retail price.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/best-laptop-deals-december-2026/",
-      "published": "2026-12-16T10:45:00+00:00",
+      "id": "6be14e9bf2",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "published": "2026-12-16T00:00:00+00:00",
       "sources": [
-        "Wired"
+        "OpenAI"
       ],
       "source_links": [
         {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/best-laptop-deals-december-2026/"
-        }
-      ],
-      "status": "unverified",
-      "score": 32
-    },
-    {
-      "id": "fb9a4cda9a",
-      "title": "Meet the Dating App Founder That Right-Wing Extremists Want to Run for President",
-      "summary": "Popular far-right figures like Nick Fuentes believe they control the youth vote the GOP needs to win the presidency in 2028—and they may have found their candidate in John McEntee.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/",
-      "published": "2026-12-16T10:30:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/"
-        }
-      ],
-      "status": "unverified",
-      "score": 32
-    },
-    {
-      "id": "aca4139f6c",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "published": "2026-12-15T23:48:41+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
-        }
-      ],
-      "status": "unverified",
-      "score": 32
-    },
-    {
-      "id": "cfd418e4fd",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "published": "2026-12-15T23:35:00+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
-        }
-      ],
-      "status": "unverified",
-      "score": 32
-    },
-    {
-      "id": "41ccd4d8be",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "summary": "A blue background with text reading: \"Gemini Decision 2\"",
-      "source": "Google Blog",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "published": "2026-12-15T21:00:00+00:00",
-      "sources": [
-        "Google Blog"
-      ],
-      "source_links": [
-        {
-          "source": "Google Blog",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+          "source": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
         }
       ],
       "status": "official",
       "score": 32
     },
     {
-      "id": "97c8efc272",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "published": "2026-12-15T20:49:47+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
-        }
-      ],
-      "status": "unverified",
-      "score": 32
-    },
-    {
-      "id": "07389d373f",
-      "title": "AI agents are running into a busywork problem",
-      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "published": "2026-12-15T19:48:51+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
-        }
-      ],
-      "status": "unverified",
-      "score": 32
-    },
-    {
-      "id": "ea9950f812",
-      "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
-      "summary": "The automaker’s “Full Self-Driving (Supervised)” feature can’t drive itself. So it’s now called “Assisted Driving” in Europe.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
-      "published": "2026-12-15T19:03:50+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/"
-        }
-      ],
-      "status": "unverified",
-      "score": 32
-    },
-    {
-      "id": "2f572a10ff",
-      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+      "id": "2ea3482d99",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-      "published": "2026-12-15T18:49:20+00:00",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "published": "2026-12-15T18:00:31+00:00",
       "sources": [
         "Ars Technica"
       ],
       "source_links": [
         {
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
+          "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
         }
       ],
       "status": "unverified",
       "score": 32
     },
     {
-      "id": "c2073afeaa",
-      "title": "Introducing Lyria 4 in Google Flow Music",
-      "summary": "Text \"Google Flow Music x Lyria 4\" next to a fast forward icon, all over a colorful blotted background",
+      "id": "a1884bad00",
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "a video showing the flow launch film",
       "source": "Google Blog",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "published": "2026-12-15T18:00:00+00:00",
       "sources": [
         "Google Blog"
@@ -1253,18 +1291,18 @@
       "source_links": [
         {
           "source": "Google Blog",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
         }
       ],
       "status": "official",
       "score": 32
     },
     {
-      "id": "c2b087006a",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "id": "42d1491982",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "source": "OpenAI",
-      "url": "https://openai.com/index/the-judgement-bubble",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "published": "2026-12-15T18:00:00+00:00",
       "sources": [
         "OpenAI"
@@ -1272,26 +1310,7 @@
       "source_links": [
         {
           "source": "OpenAI",
-          "url": "https://openai.com/index/the-judgement-bubble"
-        }
-      ],
-      "status": "official",
-      "score": 32
-    },
-    {
-      "id": "9d74801a21",
-      "title": "Helping AI understand people in their own languages and cultures",
-      "summary": "An artistic illustration of a beige world map featuring colorful plant stalks with speech bubbles growing out of different continents.",
-      "source": "Google Blog",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/",
-      "published": "2026-12-15T17:00:00+00:00",
-      "sources": [
-        "Google Blog"
-      ],
-      "source_links": [
-        {
-          "source": "Google Blog",
-          "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/"
+          "url": "https://openai.com/index/dynamic-weird-machine-programming"
         }
       ],
       "status": "official",
@@ -1355,277 +1374,334 @@
       "score": 32
     },
     {
-      "id": "20d82e36f8",
-      "title": "How Much Energy It Would Take to Make Elon Musk’s Space Data Center Dream a Reality",
-      "summary": "While the promise of abundant solar energy means operating data centers in space would be free, the amount of energy to launch them has a high price.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/",
-      "published": "2026-12-15T11:00:00+00:00",
+      "id": "0adb29b90d",
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+      "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+      "published": "2026-12-16T22:40:04+00:00",
       "sources": [
-        "Wired"
+        "TechCrunch"
       ],
       "source_links": [
         {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/"
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 24
     },
     {
-      "id": "ccd6649519",
-      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
-      "source": "NVIDIA Blog",
-      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-      "published": "2026-12-14T17:00:57+00:00",
+      "id": "71154621c9",
+      "title": "This compact 45W power bank with two built-in cables is down to $30",
+      "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when you use promo code K9D6WWD at […]",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+      "published": "2026-12-16T20:30:00+00:00",
       "sources": [
-        "NVIDIA Blog"
+        "The Verge"
       ],
       "source_links": [
         {
-          "source": "NVIDIA Blog",
-          "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
+          "source": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale"
+        }
+      ],
+      "status": "unverified",
+      "score": 24
+    },
+    {
+      "id": "22b5668d64",
+      "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
+      "summary": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
+      "published": "2026-12-16T20:22:00+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/"
+        }
+      ],
+      "status": "unverified",
+      "score": 24
+    },
+    {
+      "id": "b840e13771",
+      "title": "Alexa is coming to the Amazon Photos app",
+      "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that […]",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "published": "2026-12-16T20:06:29+00:00",
+      "sources": [
+        "The Verge"
+      ],
+      "source_links": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search"
+        }
+      ],
+      "status": "unverified",
+      "score": 24
+    },
+    {
+      "id": "278e2775e6",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "a text card reading \"Gemini Live 1 & Gemini Live Duplex 1\"",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "published": "2026-12-16T20:00:00+00:00",
+      "sources": [
+        "Google Blog"
+      ],
+      "source_links": [
+        {
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
         }
       ],
       "status": "official",
-      "score": 32
-    },
-    {
-      "id": "8689a89da6",
-      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-      "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
-      "published": "2026-12-16T06:45:18+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
-        }
-      ],
-      "status": "unverified",
       "score": 24
     },
     {
-      "id": "4e290c04cb",
-      "title": "Vimeo Promo Codes: 40% Off This December 2026",
-      "summary": "Enjoy 25% off a membership, 40% off, plus an additional 10% off annual plans, and more deals to save at Vimeo.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/vimeo-promo-code/",
-      "published": "2026-12-16T06:00:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/vimeo-promo-code/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "bd8e032c0e",
-      "title": "Total Wireless Promo Codes & Deals: 50% Off Select Plans",
-      "summary": "Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/total-wireless-promo-code/",
-      "published": "2026-12-16T06:00:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/total-wireless-promo-code/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "9214c1bf70",
-      "title": "Mountain Hardwear Coupon Code 15% Off December 2026",
-      "summary": "High-performance mountaineering and hiking apparel doesn't have to break the bank.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/mountain-hardwear-promo-codes/",
-      "published": "2026-12-16T06:00:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/mountain-hardwear-promo-codes/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "cbb3e15449",
-      "title": "eBay Coupons: 20% Off in December 2026",
-      "summary": "Save up to 60% on a selection of items at eBay, including electronics, home products, card games, car parts and more.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/ebay-coupon-code/",
-      "published": "2026-12-16T06:00:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/ebay-coupon-code/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "daffe09312",
-      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-      "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-      "published": "2026-12-16T00:30:00+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "af641e7557",
-      "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
-      "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
-      "published": "2026-12-16T00:28:40+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "1a55828fec",
-      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-      "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+      "id": "cbf4c51755",
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-      "published": "2026-12-15T23:33:33+00:00",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "published": "2026-12-16T19:46:55+00:00",
       "sources": [
         "Ars Technica"
       ],
       "source_links": [
         {
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
+          "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/"
         }
       ],
       "status": "unverified",
       "score": 24
     },
     {
-      "id": "eab1036d42",
-      "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
-      "summary": "The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.",
+      "id": "fda2882afd",
+      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+      "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's run on a book might temporarily take things […]",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+      "published": "2026-12-16T19:45:40+00:00",
+      "sources": [
+        "The Verge"
+      ],
+      "source_links": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review"
+        }
+      ],
+      "status": "unverified",
+      "score": 24
+    },
+    {
+      "id": "18f9aa68b4",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "published": "2026-12-16T19:13:34+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+        }
+      ],
+      "status": "unverified",
+      "score": 24
+    },
+    {
+      "id": "48e16621e6",
+      "title": "I tested several cases for the Switch 2 and these are the best",
+      "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratches — or worse. I’ve tested several types of […]",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+      "published": "2026-12-16T18:31:40+00:00",
+      "sources": [
+        "The Verge"
+      ],
+      "source_links": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases"
+        }
+      ],
+      "status": "unverified",
+      "score": 24
+    },
+    {
+      "id": "f38d3e6af6",
+      "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
+      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "published": "2026-12-16T17:26:06+00:00",
+      "sources": [
+        "The Verge"
+      ],
+      "source_links": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
+        }
+      ],
+      "status": "unverified",
+      "score": 24
+    },
+    {
+      "id": "869d5b494c",
+      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+      "summary": "That can fund a lot of nuclear weapons.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+      "published": "2026-12-16T16:03:47+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/"
+        }
+      ],
+      "status": "unverified",
+      "score": 24
+    },
+    {
+      "id": "9f0ac26e91",
+      "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
+      "summary": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.",
       "source": "Wired",
-      "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
-      "published": "2026-12-15T20:01:22+00:00",
+      "url": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
+      "published": "2026-12-16T13:57:42+00:00",
       "sources": [
         "Wired"
       ],
       "source_links": [
         {
           "source": "Wired",
-          "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/"
+          "url": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/"
         }
       ],
       "status": "unverified",
       "score": 24
     },
     {
-      "id": "c6dc0c9d53",
-      "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
-      "summary": "Cases of the parasitic flies have tripled since the start of November.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
-      "published": "2026-12-15T19:44:38+00:00",
+      "id": "f6240e7535",
+      "title": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
+      "summary": "The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/",
+      "published": "2026-12-16T12:00:00+00:00",
       "sources": [
-        "Ars Technica"
+        "Wired"
       ],
       "source_links": [
         {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/"
+          "source": "Wired",
+          "url": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/"
         }
       ],
       "status": "unverified",
       "score": 24
     },
     {
-      "id": "8f0f22a5f6",
-      "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
-      "summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
-      "published": "2026-12-15T18:55:14+00:00",
+      "id": "f99a9c9cb8",
+      "title": "I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)",
+      "summary": "These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally.",
+      "source": "Wired",
+      "url": "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/",
+      "published": "2026-12-16T11:33:00+00:00",
       "sources": [
-        "TechCrunch"
+        "Wired"
       ],
       "source_links": [
         {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/"
+          "source": "Wired",
+          "url": "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/"
         }
       ],
       "status": "unverified",
       "score": 24
     },
     {
-      "id": "06dfc499c9",
-      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-      "summary": "The fund will value Stripe at $159 billion.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-      "published": "2026-12-15T18:44:04+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "691018ff0d",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "summary": "Animated Lyria 4 blog header featuring the \"Lyria 4\" wordmark over colorful, layered musical note waveforms pulsing across a dotted staff grid.",
+      "id": "41ccd4d8be",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "summary": "A blue background with text reading: \"Gemini Decision 2\"",
       "source": "Google Blog",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "published": "2026-12-15T21:00:00+00:00",
+      "sources": [
+        "Google Blog"
+      ],
+      "source_links": [
+        {
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        }
+      ],
+      "status": "official",
+      "score": 24
+    },
+    {
+      "id": "ea9950f812",
+      "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
+      "summary": "The automaker’s “Full Self-Driving (Supervised)” feature can’t drive itself. So it’s now called “Assisted Driving” in Europe.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
+      "published": "2026-12-15T19:03:50+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/"
+        }
+      ],
+      "status": "unverified",
+      "score": 24
+    },
+    {
+      "id": "2f572a10ff",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "published": "2026-12-15T18:49:20+00:00",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_links": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
+        }
+      ],
+      "status": "unverified",
+      "score": 24
+    },
+    {
+      "id": "c2073afeaa",
+      "title": "Introducing Lyria 4 in Google Flow Music",
+      "summary": "Text \"Google Flow Music x Lyria 4\" next to a fast forward icon, all over a colorful blotted background",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
       "published": "2026-12-15T18:00:00+00:00",
       "sources": [
         "Google Blog"
@@ -1633,162 +1709,48 @@
       "source_links": [
         {
           "source": "Google Blog",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
         }
       ],
       "status": "official",
       "score": 24
     },
     {
-      "id": "2604d4b6ed",
-      "title": "Announcing the first research projects selected for REPLIQA",
-      "summary": "A split image comparing branching pink underwater coral on the left to intricate metallic cables on the right.",
-      "source": "Google Blog",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
+      "id": "c2b087006a",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/the-judgement-bubble",
       "published": "2026-12-15T18:00:00+00:00",
       "sources": [
-        "Google Blog"
+        "OpenAI"
       ],
       "source_links": [
         {
-          "source": "Google Blog",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/"
+          "source": "OpenAI",
+          "url": "https://openai.com/index/the-judgement-bubble"
         }
       ],
       "status": "official",
       "score": 24
     },
     {
-      "id": "c54598f405",
-      "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
-      "summary": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
-      "published": "2026-12-15T17:39:31+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "546f79d9d8",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "id": "9d74801a21",
+      "title": "Helping AI understand people in their own languages and cultures",
+      "summary": "An artistic illustration of a beige world map featuring colorful plant stalks with speech bubbles growing out of different continents.",
       "source": "Google Blog",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "published": "2026-12-15T17:30:00+00:00",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/",
+      "published": "2026-12-15T17:00:00+00:00",
       "sources": [
         "Google Blog"
       ],
       "source_links": [
         {
           "source": "Google Blog",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+          "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/"
         }
       ],
       "status": "official",
-      "score": 24
-    },
-    {
-      "id": "b1f8d025a8",
-      "title": "Tesla gets green light to sell its assisted-driving software across the EU",
-      "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
-      "published": "2026-12-15T17:25:56+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "5c70f6d349",
-      "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
-      "summary": "The FBI director sidelined auditors and targeted a reporter who covered him. To extend the bureau’s warrantless spying of Americans’ communications, Republicans will need Democrats in a vote today.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
-      "published": "2026-12-15T17:24:20+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "225f5831df",
-      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
-      "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
-      "published": "2026-12-15T17:03:32+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "505a9ad12c",
-      "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
-      "summary": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
-      "published": "2026-12-15T16:42:22+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "3508a8e328",
-      "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
-      "summary": "The company is working on treating Parkinson’s disease with a device that has living brain cells and electronic components.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/science-corp-living-brain-implant/",
-      "published": "2026-12-15T16:00:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/science-corp-living-brain-implant/"
-        }
-      ],
-      "status": "unverified",
       "score": 24
     },
     {
@@ -1849,194 +1811,346 @@
       "score": 24
     },
     {
-      "id": "a34470196e",
-      "title": "The Best 3-in-1 Apple Charging Stations After Testing 30+ Models",
-      "summary": "I tried all the top models to find the best 3-in-1 Apple charging stations, pads, and more. Keep your iPhone, Apple Watch, and AirPods topped up with these WIRED-tested docking systems.",
+      "id": "76e59e3f59",
+      "title": "Lectric XP Lite3 Review: Beginner-First",
+      "summary": "I’d never ridden an ebike before this one, and now I never want to go back.",
       "source": "Wired",
-      "url": "https://www.wired.com/gallery/best-apple-3-in-1-wireless-chargers/",
-      "published": "2026-12-15T10:15:00+00:00",
+      "url": "https://www.wired.com/review/lectric-xp-lite-3/",
+      "published": "2026-12-16T11:15:00+00:00",
       "sources": [
         "Wired"
       ],
       "source_links": [
         {
           "source": "Wired",
-          "url": "https://www.wired.com/gallery/best-apple-3-in-1-wireless-chargers/"
+          "url": "https://www.wired.com/review/lectric-xp-lite-3/"
         }
       ],
       "status": "unverified",
-      "score": 24
+      "score": 16
     },
     {
-      "id": "a36c73470d",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "id": "3aea493a06",
+      "title": "The Best Smart Bird Feeders for Backyard Birding (2026)",
+      "summary": "These devices come with cameras and connected apps to let you see and learn about the birds in your neighborhood.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/best-smart-bird-feeders/",
+      "published": "2026-12-16T11:00:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/best-smart-bird-feeders/"
+        }
+      ],
+      "status": "unverified",
+      "score": 16
+    },
+    {
+      "id": "0f74cbf182",
+      "title": "Best Laptop Deals (2026): 5 Winners I’ve Tested Myself",
+      "summary": "Whether it’s a MacBook or budget Windows device, these laptop deals take hundreds off the retail price.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/best-laptop-deals-december-2026/",
+      "published": "2026-12-16T10:45:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/best-laptop-deals-december-2026/"
+        }
+      ],
+      "status": "unverified",
+      "score": 16
+    },
+    {
+      "id": "b330b9eccc",
+      "title": "The Extreme Right Has a Plan to Take Over the GOP—and It Starts With This Guy",
+      "summary": "John McEntee, a former Trump aide who founded a conservative Christian dating app funded by Peter Thiel, ticks all the boxes to be the white nationalists’ preferred presidential candidate.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/",
+      "published": "2026-12-16T10:30:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/"
+        }
+      ],
+      "status": "unverified",
+      "score": 16
+    },
+    {
+      "id": "9214c1bf70",
+      "title": "Mountain Hardwear Coupon Code 15% Off December 2026",
+      "summary": "High-performance mountaineering and hiking apparel doesn't have to break the bank.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/mountain-hardwear-promo-codes/",
+      "published": "2026-12-16T06:00:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/mountain-hardwear-promo-codes/"
+        }
+      ],
+      "status": "unverified",
+      "score": 16
+    },
+    {
+      "id": "bd8e032c0e",
+      "title": "Total Wireless Promo Codes & Deals: 50% Off Select Plans",
+      "summary": "Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/total-wireless-promo-code/",
+      "published": "2026-12-16T06:00:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/total-wireless-promo-code/"
+        }
+      ],
+      "status": "unverified",
+      "score": 16
+    },
+    {
+      "id": "b74742b3e8",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "published": "2026-12-15T08:00:00+00:00",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "published": "2026-12-16T00:00:00+00:00",
       "sources": [
         "OpenAI"
       ],
       "source_links": [
         {
           "source": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
         }
       ],
       "status": "official",
-      "score": 24
+      "score": 16
     },
     {
-      "id": "2c0d077063",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "published": "2026-12-15T06:00:00+00:00",
-      "sources": [
-        "OpenAI"
-      ],
-      "source_links": [
-        {
-          "source": "OpenAI",
-          "url": "https://openai.com/index/enterprise-ai-in-2027"
-        }
-      ],
-      "status": "official",
-      "score": 24
-    },
-    {
-      "id": "5ba6b25e88",
-      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-      "summary": "\"The booster is meant to land with tiny residuals.\"",
+      "id": "1a55828fec",
+      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-      "published": "2026-12-14T21:28:02+00:00",
+      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+      "published": "2026-12-15T23:33:33+00:00",
       "sources": [
         "Ars Technica"
       ],
       "source_links": [
         {
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
+          "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
         }
       ],
       "status": "unverified",
-      "score": 24
+      "score": 16
     },
     {
-      "id": "dbd97c8b58",
-      "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-      "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
+      "id": "eab1036d42",
+      "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
+      "summary": "The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
+      "published": "2026-12-15T20:01:22+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/"
+        }
+      ],
+      "status": "unverified",
+      "score": 16
+    },
+    {
+      "id": "c6dc0c9d53",
+      "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+      "summary": "Cases of the parasitic flies have tripled since the start of November.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-      "published": "2026-12-14T21:18:21+00:00",
+      "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+      "published": "2026-12-15T19:44:38+00:00",
       "sources": [
         "Ars Technica"
       ],
       "source_links": [
         {
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/"
+          "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/"
         }
       ],
       "status": "unverified",
-      "score": 24
+      "score": 16
     },
     {
-      "id": "8e72b5ad7b",
-      "title": "The looming shortage of astronaut transportation is no longer theoretical",
-      "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
-      "published": "2026-12-14T20:12:41+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "9453f76201",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "published": "2026-12-14T20:00:00+00:00",
-      "sources": [
-        "OpenAI"
-      ],
-      "source_links": [
-        {
-          "source": "OpenAI",
-          "url": "https://openai.com/index/norad-tracks-santa-2026"
-        }
-      ],
-      "status": "official",
-      "score": 24
-    },
-    {
-      "id": "9f160e6787",
-      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
-      "summary": "Tooling and permissions issues led to a delay in automated recovery.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-      "published": "2026-12-14T19:47:27+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "6e13be6fc7",
-      "title": "Is insurance the answer?",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "published": "2026-12-14T18:00:00+00:00",
-      "sources": [
-        "OpenAI"
-      ],
-      "source_links": [
-        {
-          "source": "OpenAI",
-          "url": "https://openai.com/index/is-insurance-the-answer"
-        }
-      ],
-      "status": "official",
-      "score": 24
-    },
-    {
-      "id": "aa609878bc",
-      "title": "How the UK searched for love IRL in 2026",
-      "summary": "Green, blue, and pink Google icons blurred in a gradient background",
+      "id": "691018ff0d",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "summary": "Animated Lyria 4 blog header featuring the \"Lyria 4\" wordmark over colorful, layered musical note waveforms pulsing across a dotted staff grid.",
       "source": "Google Blog",
-      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/year-in-search-2026-uk-irl-dating-trends/",
-      "published": "2026-12-14T17:00:00+00:00",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "published": "2026-12-15T18:00:00+00:00",
       "sources": [
         "Google Blog"
       ],
       "source_links": [
         {
           "source": "Google Blog",
-          "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/year-in-search-2026-uk-irl-dating-trends/"
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
         }
       ],
       "status": "official",
-      "score": 24
+      "score": 16
+    },
+    {
+      "id": "2604d4b6ed",
+      "title": "Announcing the first research projects selected for REPLIQA",
+      "summary": "A split image comparing branching pink underwater coral on the left to intricate metallic cables on the right.",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
+      "published": "2026-12-15T18:00:00+00:00",
+      "sources": [
+        "Google Blog"
+      ],
+      "source_links": [
+        {
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/"
+        }
+      ],
+      "status": "official",
+      "score": 16
+    },
+    {
+      "id": "c54598f405",
+      "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
+      "summary": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
+      "published": "2026-12-15T17:39:31+00:00",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_links": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/"
+        }
+      ],
+      "status": "unverified",
+      "score": 16
+    },
+    {
+      "id": "546f79d9d8",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "published": "2026-12-15T17:30:00+00:00",
+      "sources": [
+        "Google Blog"
+      ],
+      "source_links": [
+        {
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+        }
+      ],
+      "status": "official",
+      "score": 16
+    },
+    {
+      "id": "5c70f6d349",
+      "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
+      "summary": "The FBI director sidelined auditors and targeted a reporter who covered him. To extend the bureau’s warrantless spying of Americans’ communications, Republicans will need Democrats in a vote today.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
+      "published": "2026-12-15T17:24:20+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/"
+        }
+      ],
+      "status": "unverified",
+      "score": 16
+    },
+    {
+      "id": "225f5831df",
+      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+      "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+      "published": "2026-12-15T17:03:32+00:00",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_links": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/"
+        }
+      ],
+      "status": "unverified",
+      "score": 16
+    },
+    {
+      "id": "505a9ad12c",
+      "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+      "summary": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
+      "published": "2026-12-15T16:42:22+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/"
+        }
+      ],
+      "status": "unverified",
+      "score": 16
+    },
+    {
+      "id": "3508a8e328",
+      "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
+      "summary": "The company is working on treating Parkinson’s disease with a device that has living brain cells and electronic components.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/science-corp-living-brain-implant/",
+      "published": "2026-12-15T16:00:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/science-corp-living-brain-implant/"
+        }
+      ],
+      "status": "unverified",
+      "score": 16
     },
     {
       "id": "e6a7f848e0",
@@ -2052,25 +2166,6 @@
         {
           "source": "Ars Technica",
           "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "008c5b2281",
-      "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
-      "summary": "The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions, the retailer hopes.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
-      "published": "2026-12-15T15:02:42+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/"
         }
       ],
       "status": "unverified",
@@ -2131,234 +2226,6 @@
         }
       ],
       "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "00632132fb",
-      "title": "Best Gifts for Parents (and Their Babies): Bottle Washers, Prepared Meals, and More",
-      "summary": "If your friend is in the depths of newborn survival, these gifts and gadgets can go a long way to help make parenting a little easier.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/gifts-for-parents-2026/",
-      "published": "2026-12-15T11:15:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/gifts-for-parents-2026/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "6526c7d028",
-      "title": "26 Best Gifts for Men, Manly Men, and Manly Man Men (2026)",
-      "summary": "When you need something that’s as mannishly masculinized as you can get for the Man™ in your life, we have you covered.",
-      "source": "Wired",
-      "url": "https://www.wired.com/gallery/best-gifts-for-manly-men-2026/",
-      "published": "2026-12-15T10:45:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/gallery/best-gifts-for-manly-men-2026/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "f1c6977e89",
-      "title": "The Perfect Tech Travel Kit (2026): 3 Anker Chargers",
-      "summary": "Three Anker chargers are all you need to power your gadgets.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/minimalist-tech-travel-kit-deals-december-2026/",
-      "published": "2026-12-15T10:45:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/minimalist-tech-travel-kit-deals-december-2026/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "760db95214",
-      "title": "TurboTax Full Service Coupons This December 2026",
-      "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/turbotax-coupon/",
-      "published": "2026-12-15T06:00:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/turbotax-coupon/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "ce409a33fd",
-      "title": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist",
-      "summary": "Save over 25% when you opt for H&R Block’s free online offering, plus a tax pro review.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/hr-block-coupon/",
-      "published": "2026-12-15T06:00:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/hr-block-coupon/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "fb609c0e1d",
-      "title": "LegalZoom Promo Code: Exclusive 10% Off LLC Formations",
-      "summary": "Save on top services at LegalZoom, like LLC registration, incorporation, estate plans, and more with coupons and deals from WIRED.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/legalzoom-promo-code/",
-      "published": "2026-12-15T06:00:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/legalzoom-promo-code/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "6aeb32546f",
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "summary": "The NemesIIS fallout is still very much in play.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "published": "2026-12-14T21:38:06+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "003a9105ff",
-      "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
-      "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
-      "published": "2026-12-14T21:00:25+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "81f2e5d2c4",
-      "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
-      "summary": "It even tests modded EVs to ensure their range isn't too diminished.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
-      "published": "2026-12-14T19:42:07+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "89651d2063",
-      "title": "Meet Skydive",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/meet-skydive",
-      "published": "2026-12-14T18:00:00+00:00",
-      "sources": [
-        "OpenAI"
-      ],
-      "source_links": [
-        {
-          "source": "OpenAI",
-          "url": "https://openai.com/index/meet-skydive"
-        }
-      ],
-      "status": "official",
-      "score": 16
-    },
-    {
-      "id": "2f9add3b0d",
-      "title": "Meet the new Gemini agent, built to stay steps ahead",
-      "summary": "Gemini capabilities rendering",
-      "source": "Google Blog",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "published": "2026-12-14T17:00:00+00:00",
-      "sources": [
-        "Google Blog"
-      ],
-      "source_links": [
-        {
-          "source": "Google Blog",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
-        }
-      ],
-      "status": "official",
-      "score": 16
-    },
-    {
-      "id": "efa11f4aa8",
-      "title": "The biggest upgrade to Gemini Live yet",
-      "summary": "Ask Gemini animation",
-      "source": "Google Blog",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
-      "published": "2026-12-14T17:00:00+00:00",
-      "sources": [
-        "Google Blog"
-      ],
-      "source_links": [
-        {
-          "source": "Google Blog",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
-        }
-      ],
-      "status": "official",
       "score": 16
     }
   ]
