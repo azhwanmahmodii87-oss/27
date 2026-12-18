@@ -1,0 +1,41 @@
+{
+  "news": {
+    "id": "b2e5963357",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+    "source": "Google Blog",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "published": "2026-12-17T17:00:00+00:00",
+    "sources": [
+      "Google Blog"
+    ],
+    "source_links": [
+      {
+        "source": "Google Blog",
+        "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+      }
+    ],
+    "status": "official",
+    "score": 40
+  },
+  "title": "Try the new Google Finance app on iOS for real-time market data and instant insights",
+  "scenes": [
+    {
+      "narration": "Tech news you need to know. Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "The new Google Finance app is now on iOS.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "Track portfolios with real-time data and get instant AI insights.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "This was announced by Google Blog.",
+      "search": "artificial intelligence data center"
+    }
+  ],
+  "method": "template"
+}
