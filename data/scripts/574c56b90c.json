@@ -1,0 +1,37 @@
+{
+  "news": {
+    "id": "574c56b90c",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+    "source": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "published": "2026-12-18T16:00:00+00:00",
+    "sources": [
+      "Google Blog"
+    ],
+    "source_links": [
+      {
+        "source": "Google Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+      }
+    ],
+    "status": "official",
+    "score": 32
+  },
+  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "scenes": [
+    {
+      "narration": "Tech news you need to know. Google’s 2026 year in review: Research breakthroughs for the agentic era.",
+      "search": "robot technology"
+    },
+    {
+      "narration": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "search": "robot technology"
+    },
+    {
+      "narration": "This was announced by Google Blog.",
+      "search": "robot technology"
+    }
+  ],
+  "method": "template"
+}
