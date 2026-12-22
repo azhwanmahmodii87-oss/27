@@ -1,0 +1,37 @@
+{
+  "news": {
+    "id": "229f464a37",
+    "title": "Introducing OpenAI Voyager",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/voyager",
+    "published": "2026-12-21T14:00:00+00:00",
+    "sources": [
+      "OpenAI"
+    ],
+    "source_links": [
+      {
+        "source": "OpenAI",
+        "url": "https://openai.com/index/voyager"
+      }
+    ],
+    "status": "official",
+    "score": 40
+  },
+  "title": "Introducing OpenAI Voyager",
+  "scenes": [
+    {
+      "narration": "Tech news you need to know. Introducing OpenAI Voyager.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "This was announced by OpenAI.",
+      "search": "artificial intelligence data center"
+    }
+  ],
+  "method": "template"
+}
