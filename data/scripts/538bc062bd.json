@@ -1,0 +1,37 @@
+{
+  "news": {
+    "id": "538bc062bd",
+    "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
+    "summary": "A wooden desk with an embossed Google “G” logo and potted green plants in front of a backlit white backdrop reading “The Beyond Series — The Next Canvas.”",
+    "source": "Google Blog",
+    "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+    "published": "2026-12-23T02:00:00+00:00",
+    "sources": [
+      "Google Blog"
+    ],
+    "source_links": [
+      {
+        "source": "Google Blog",
+        "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/"
+      }
+    ],
+    "status": "official",
+    "score": 40
+  },
+  "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
+  "scenes": [
+    {
+      "narration": "Tech news you need to know. How we’re partnering with Japan’s creative community to build AI responsibly.",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "A wooden desk with an embossed Google “G” logo and potted green plants in front of a backlit white backdrop reading “The Beyond Series — The Next Canvas.”",
+      "search": "artificial intelligence data center"
+    },
+    {
+      "narration": "This was announced by Google Blog.",
+      "search": "artificial intelligence data center"
+    }
+  ],
+  "method": "template"
+}
