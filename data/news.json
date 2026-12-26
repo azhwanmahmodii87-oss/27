@@ -1,10 +1,29 @@
 {
-  "generated_at": "2026-12-25T11:51:34.659572+00:00",
+  "generated_at": "2026-12-26T11:20:44.220960+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "errors": [],
-  "count": 60,
+  "count": 41,
   "items": [
+    {
+      "id": "f55e55d182",
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "published": "2026-12-26T10:00:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
+        }
+      ],
+      "status": "unverified",
+      "score": 56
+    },
     {
       "id": "e4338c6606",
       "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -27,22 +46,79 @@
         }
       ],
       "status": "confirmed",
-      "score": 56
+      "score": 48
     },
     {
-      "id": "00920ea118",
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "published": "2026-12-25T10:00:00+00:00",
+      "id": "3c1f0f27a3",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "published": "2026-12-26T10:30:00+00:00",
       "sources": [
-        "MIT Technology Review"
+        "Wired"
       ],
       "source_links": [
         {
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+          "source": "Wired",
+          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+        }
+      ],
+      "status": "unverified",
+      "score": 48
+    },
+    {
+      "id": "ced073f05d",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "source": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T00:15:05+00:00",
+      "sources": [
+        "BBC Technology"
+      ],
+      "source_links": [
+        {
+          "source": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "61f43eb373",
+      "title": "China warns of global economic chaos over US chip law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "source": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T14:01:20+00:00",
+      "sources": [
+        "BBC Technology"
+      ],
+      "source_links": [
+        {
+          "source": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "b756c747ed",
+      "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+      "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+      "published": "2026-12-26T11:00:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/"
         }
       ],
       "status": "unverified",
@@ -65,45 +141,159 @@
         }
       ],
       "status": "unverified",
-      "score": 40
+      "score": 32
     },
     {
-      "id": "428d02479c",
-      "title": "Folding Phones Finally Broke Through in 2026",
-      "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
+      "id": "0fdda59693",
+      "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
+      "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
       "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
-      "published": "2026-12-25T11:00:00+00:00",
+      "url": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
+      "published": "2026-12-26T11:00:00+00:00",
       "sources": [
         "Wired"
       ],
       "source_links": [
         {
           "source": "Wired",
-          "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/"
+          "url": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/"
         }
       ],
       "status": "unverified",
-      "score": 40
+      "score": 32
     },
     {
-      "id": "6d16f88b07",
-      "title": "This Is What a Quantum Guitar Sounds Like",
-      "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
+      "id": "4701061309",
+      "title": "Prediction Markets Are Ruining Reality TV",
+      "summary": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.",
       "source": "Wired",
-      "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
-      "published": "2026-12-25T10:00:00+00:00",
+      "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
+      "published": "2026-12-26T11:00:00+00:00",
       "sources": [
         "Wired"
       ],
       "source_links": [
         {
           "source": "Wired",
-          "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/"
+          "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/"
         }
       ],
       "status": "unverified",
-      "score": 40
+      "score": 32
+    },
+    {
+      "id": "1429b3f6b5",
+      "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+      "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+      "published": "2026-12-26T10:30:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "9195f0af5e",
+      "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
+      "summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/att-vs-tmobile/",
+      "published": "2026-12-26T10:00:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/att-vs-tmobile/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "b1338a8141",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "published": "2026-12-25T23:25:29+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "98754361a3",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "published": "2026-12-25T13:00:00+00:00",
+      "sources": [
+        "The Verge"
+      ],
+      "source_links": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "50f75a3c0e",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "published": "2026-12-25T12:00:00+00:00",
+      "sources": [
+        "The Verge"
+      ],
+      "source_links": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "aad8d02e8d",
+      "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+      "summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+      "published": "2026-12-25T12:00:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
     },
     {
       "id": "c1b7c1b7b4",
@@ -122,7 +312,7 @@
         }
       ],
       "status": "unverified",
-      "score": 40
+      "score": 32
     },
     {
       "id": "d688340e3b",
@@ -141,109 +331,71 @@
         }
       ],
       "status": "unverified",
-      "score": 40
+      "score": 32
     },
     {
-      "id": "5ad1ee0955",
-      "title": "AI is giving people an extreme case of future shock",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+      "id": "00920ea118",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
       "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "published": "2026-12-24T10:00:00+00:00",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "published": "2026-12-25T10:00:00+00:00",
       "sources": [
         "MIT Technology Review"
       ],
       "source_links": [
         {
           "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+          "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 24
     },
     {
-      "id": "0d908e304b",
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "published": "2026-12-23T13:10:00+00:00",
+      "id": "1348223f16",
+      "title": "A look back at the European unicorns of 2026",
+      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "published": "2026-12-25T23:45:00+00:00",
       "sources": [
-        "MIT Technology Review"
+        "TechCrunch"
       ],
       "source_links": [
         {
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 24
     },
     {
-      "id": "148fca08aa",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "source": "BBC Technology",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T12:36:17+00:00",
+      "id": "78e0e7dc1b",
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "published": "2026-12-25T12:00:00+00:00",
       "sources": [
-        "BBC Technology"
+        "The Verge"
       ],
       "source_links": [
         {
-          "source": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+          "source": "The Verge",
+          "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 24
     },
     {
-      "id": "ff9375ea32",
-      "title": "Element Roku TV Smart Projector Review: Simply Budget",
-      "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
+      "id": "428d02479c",
+      "title": "Folding Phones Finally Broke Through in 2026",
+      "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
       "source": "Wired",
-      "url": "https://www.wired.com/review/element-roku-tv-smart-projector/",
-      "published": "2026-12-25T11:15:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/review/element-roku-tv-smart-projector/"
-        }
-      ],
-      "status": "unverified",
-      "score": 32
-    },
-    {
-      "id": "e568140651",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "summary": "This holiday season, give the gift of repairability.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "published": "2026-12-25T11:00:28+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
-        }
-      ],
-      "status": "unverified",
-      "score": 32
-    },
-    {
-      "id": "10c546180d",
-      "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
-      "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
+      "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
       "published": "2026-12-25T11:00:00+00:00",
       "sources": [
         "Wired"
@@ -251,30 +403,30 @@
       "source_links": [
         {
           "source": "Wired",
-          "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/"
+          "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/"
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 24
     },
     {
-      "id": "764138c62c",
-      "title": "Everything to Look for When Buying a New Laptop Right Now",
-      "summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
+      "id": "6d16f88b07",
+      "title": "This Is What a Quantum Guitar Sounds Like",
+      "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
       "source": "Wired",
-      "url": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
-      "published": "2026-12-25T10:30:00+00:00",
+      "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+      "published": "2026-12-25T10:00:00+00:00",
       "sources": [
         "Wired"
       ],
       "source_links": [
         {
           "source": "Wired",
-          "url": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/"
+          "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/"
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 24
     },
     {
       "id": "bdc9a4f892",
@@ -293,7 +445,7 @@
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 24
     },
     {
       "id": "67551da407",
@@ -312,7 +464,7 @@
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 24
     },
     {
       "id": "cc95cb1ea3",
@@ -331,7 +483,7 @@
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 24
     },
     {
       "id": "6077975631",
@@ -350,7 +502,7 @@
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 24
     },
     {
       "id": "8bb7b3db45",
@@ -369,7 +521,7 @@
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 24
     },
     {
       "id": "4b63fc6d90",
@@ -385,239 +537,6 @@
         {
           "source": "The Verge",
           "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
-        }
-      ],
-      "status": "unverified",
-      "score": 32
-    },
-    {
-      "id": "f921df739d",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "published": "2026-12-24T10:50:37+00:00",
-      "sources": [
-        "The Verge"
-      ],
-      "source_links": [
-        {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
-        }
-      ],
-      "status": "unverified",
-      "score": 32
-    },
-    {
-      "id": "0429bc105a",
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously […]",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "published": "2026-12-23T21:09:22+00:00",
-      "sources": [
-        "The Verge",
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
-        },
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
-        }
-      ],
-      "status": "confirmed",
-      "score": 32
-    },
-    {
-      "id": "1b899673af",
-      "title": "The problem with crop-based jet fuel",
-      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-      "published": "2026-12-23T17:00:00+00:00",
-      "sources": [
-        "MIT Technology Review"
-      ],
-      "source_links": [
-        {
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "7ea05cfeb1",
-      "title": "See the data behind our investigation of deaths at the border",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "published": "2026-12-23T17:00:00+00:00",
-      "sources": [
-        "MIT Technology Review"
-      ],
-      "source_links": [
-        {
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "9cb4f27cba",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "published": "2026-12-23T17:00:00+00:00",
-      "sources": [
-        "MIT Technology Review"
-      ],
-      "source_links": [
-        {
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "27f6619519",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "published": "2026-12-24T18:44:38+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "a8c1795a2a",
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "published": "2026-12-24T15:40:17+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "bec0200027",
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "published": "2026-12-24T15:30:00+00:00",
-      "sources": [
-        "The Verge"
-      ],
-      "source_links": [
-        {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "4435aeb4a5",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "published": "2026-12-24T15:00:23+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "808ef8c07a",
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "published": "2026-12-24T13:00:41+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "abac3740d4",
-      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone […]",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-      "published": "2026-12-24T13:00:00+00:00",
-      "sources": [
-        "The Verge"
-      ],
-      "source_links": [
-        {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "f088001198",
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "published": "2026-12-24T12:00:10+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
         }
       ],
       "status": "unverified",
@@ -643,289 +562,213 @@
       "score": 24
     },
     {
-      "id": "567e4bf9c7",
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+      "id": "ff9375ea32",
+      "title": "Element Roku TV Smart Projector Review: Simply Budget",
+      "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
       "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "published": "2026-12-24T11:00:00+00:00",
+      "url": "https://www.wired.com/review/element-roku-tv-smart-projector/",
+      "published": "2026-12-25T11:15:00+00:00",
       "sources": [
         "Wired"
       ],
       "source_links": [
         {
           "source": "Wired",
-          "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/"
+          "url": "https://www.wired.com/review/element-roku-tv-smart-projector/"
         }
       ],
       "status": "unverified",
-      "score": 24
+      "score": 16
     },
     {
-      "id": "99e047ce37",
-      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+      "id": "e568140651",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "summary": "This holiday season, give the gift of repairability.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "published": "2026-12-25T11:00:28+00:00",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_links": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
+        }
+      ],
+      "status": "unverified",
+      "score": 16
+    },
+    {
+      "id": "10c546180d",
+      "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+      "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
       "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-      "published": "2026-12-24T11:00:00+00:00",
+      "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
+      "published": "2026-12-25T11:00:00+00:00",
       "sources": [
         "Wired"
       ],
       "source_links": [
         {
           "source": "Wired",
-          "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/"
+          "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/"
         }
       ],
       "status": "unverified",
-      "score": 24
+      "score": 16
     },
     {
-      "id": "977b68409d",
-      "title": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
-      "summary": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality.",
+      "id": "764138c62c",
+      "title": "Everything to Look for When Buying a New Laptop Right Now",
+      "summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
       "source": "Wired",
-      "url": "https://www.wired.com/review/klh-audio-model-four/",
-      "published": "2026-12-24T10:45:00+00:00",
+      "url": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
+      "published": "2026-12-25T10:30:00+00:00",
       "sources": [
         "Wired"
       ],
       "source_links": [
         {
           "source": "Wired",
-          "url": "https://www.wired.com/review/klh-audio-model-four/"
+          "url": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/"
         }
       ],
       "status": "unverified",
-      "score": 24
+      "score": 16
     },
     {
-      "id": "7260282256",
-      "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
-      "summary": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
-      "published": "2026-12-24T10:00:00+00:00",
+      "id": "27f6619519",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "published": "2026-12-24T18:44:38+00:00",
       "sources": [
-        "Wired"
+        "Ars Technica"
       ],
       "source_links": [
         {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/"
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
         }
       ],
       "status": "unverified",
-      "score": 24
+      "score": 16
     },
     {
-      "id": "09658eddb4",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "id": "a8c1795a2a",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "published": "2026-12-23T22:19:38+00:00",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "published": "2026-12-24T15:40:17+00:00",
       "sources": [
         "TechCrunch"
       ],
       "source_links": [
         {
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+          "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
         }
       ],
       "status": "unverified",
-      "score": 24
+      "score": 16
     },
     {
-      "id": "4ad336ac44",
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial […]",
+      "id": "bec0200027",
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]",
       "source": "The Verge",
-      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "published": "2026-12-23T21:40:44+00:00",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "published": "2026-12-24T15:30:00+00:00",
       "sources": [
         "The Verge"
       ],
       "source_links": [
         {
           "source": "The Verge",
-          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+          "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale"
         }
       ],
       "status": "unverified",
-      "score": 24
+      "score": 16
     },
     {
-      "id": "b2acdd8baa",
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "id": "4435aeb4a5",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "published": "2026-12-23T21:00:50+00:00",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "published": "2026-12-24T15:00:23+00:00",
       "sources": [
         "Ars Technica"
       ],
       "source_links": [
         {
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+          "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
         }
       ],
       "status": "unverified",
-      "score": 24
+      "score": 16
     },
     {
-      "id": "a7001f6cb1",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "published": "2026-12-23T18:51:10+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "5b3d3adfea",
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "id": "808ef8c07a",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "published": "2026-12-23T18:30:32+00:00",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "published": "2026-12-24T13:00:41+00:00",
       "sources": [
         "Ars Technica"
       ],
       "source_links": [
         {
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
+          "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/"
         }
       ],
       "status": "unverified",
-      "score": 24
+      "score": 16
     },
     {
-      "id": "06bfad1ac6",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "published": "2026-12-23T18:12:10+00:00",
+      "id": "abac3740d4",
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone […]",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "published": "2026-12-24T13:00:00+00:00",
       "sources": [
-        "TechCrunch"
+        "The Verge"
       ],
       "source_links": [
         {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+          "source": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026"
         }
       ],
       "status": "unverified",
-      "score": 24
+      "score": 16
     },
     {
-      "id": "f4cf7434bb",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+      "id": "f088001198",
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "published": "2026-12-23T17:22:03+00:00",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "published": "2026-12-24T12:00:10+00:00",
       "sources": [
         "Ars Technica"
       ],
       "source_links": [
         {
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
+          "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
         }
       ],
       "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "50b294543b",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "published": "2026-12-23T16:43:29+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "c6f2174504",
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "published": "2026-12-23T16:01:07+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "6722796f8f",
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "published": "2026-12-23T15:34:47+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "c6b321ea83",
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "published": "2026-12-23T15:30:14+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
+      "score": 16
     },
     {
       "id": "2518bd129c",
@@ -941,215 +784,6 @@
         {
           "source": "The Verge",
           "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "2aa057ba94",
-      "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
-      "summary": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
-      "source": "Wired",
-      "url": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
-      "published": "2026-12-24T11:02:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/review/ecoflow-titan-5000-plus/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "8df5cf5ec5",
-      "title": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
-      "summary": "No subscription, no charging, and surprisingly reliable transcription make this $99 ring easy to like—despite the limited warranty.",
-      "source": "Wired",
-      "url": "https://www.wired.com/review/pebble-index-01/",
-      "published": "2026-12-24T10:30:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/review/pebble-index-01/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "f2bc73873c",
-      "title": "In Memoriam: Our top 12 Clint Eastwood films",
-      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "published": "2026-12-23T23:10:59+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "32ea59502f",
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "published": "2026-12-23T19:00:10+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "8d219af96e",
-      "title": "Hundreds of papers include randomly generated data",
-      "summary": "Only a subset of cases present the random data as genuine, though.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-      "published": "2026-12-23T17:50:51+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "0b3a25040b",
-      "title": "Roku's home screen is recommending Fox apps following acquisition",
-      "summary": "Users can opt out of recommendations.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-      "published": "2026-12-23T17:20:38+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "4009caaae0",
-      "title": "Slate starts truck production, says deliveries will start in 2026",
-      "summary": "Now it’s time to see how many of those preorders turn into real orders.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-      "published": "2026-12-23T14:41:35+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "043f7c763a",
-      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-      "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-      "published": "2026-12-23T14:24:32+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "2e8a3bf6b6",
-      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-      "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-      "published": "2026-12-23T12:00:55+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "6fa6788a0a",
-      "title": "Ars Technica's top video games of 2026",
-      "summary": "Wait, were there games released this year that weren't GTA VI ?",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-      "published": "2026-12-23T12:00:48+00:00",
-      "sources": [
-        "Ars Technica"
-      ],
-      "source_links": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "fb9dde5de9",
-      "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
-      "summary": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
-      "published": "2026-12-23T12:00:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/"
         }
       ],
       "status": "unverified",
