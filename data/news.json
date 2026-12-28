@@ -1,47 +1,408 @@
 {
-  "generated_at": "2026-12-27T11:29:43.996795+00:00",
+  "generated_at": "2026-12-28T13:45:57.703410+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "errors": [],
-  "count": 29,
+  "count": 40,
   "items": [
     {
-      "id": "26ba7f5a71",
-      "title": "Vibe Printing Is the Future of Manufacturing",
-      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-      "published": "2026-12-27T11:00:00+00:00",
+      "id": "41dd82552b",
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was […]",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "published": "2026-12-28T12:00:00+00:00",
       "sources": [
-        "Wired"
+        "The Verge"
       ],
       "source_links": [
         {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/"
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review"
+        }
+      ],
+      "status": "unverified",
+      "score": 56
+    },
+    {
+      "id": "90341fb05c",
+      "title": "What’s next in space for 2027",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "published": "2026-12-28T10:00:00+00:00",
+      "sources": [
+        "MIT Technology Review"
+      ],
+      "source_links": [
+        {
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+        }
+      ],
+      "status": "unverified",
+      "score": 48
+    },
+    {
+      "id": "7466f0d363",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "source": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T03:37:58+00:00",
+      "sources": [
+        "BBC Technology"
+      ],
+      "source_links": [
+        {
+          "source": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "status": "unverified",
+      "score": 48
+    },
+    {
+      "id": "54bc209de8",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "published": "2026-12-27T19:32:22+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        }
+      ],
+      "status": "unverified",
+      "score": 48
+    },
+    {
+      "id": "373e3be0b3",
+      "title": "This invisible light could make indoor air safer",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "published": "2026-12-28T10:00:00+00:00",
+      "sources": [
+        "MIT Technology Review"
+      ],
+      "source_links": [
+        {
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
         }
       ],
       "status": "unverified",
       "score": 40
     },
     {
-      "id": "595c0b9089",
-      "title": "It’s Official. I’m a Widget Guy Now",
-      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "id": "1d701c99b3",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+      "source": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T00:20:31+00:00",
+      "sources": [
+        "BBC Technology"
+      ],
+      "source_links": [
+        {
+          "source": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "8e412fd4a3",
+      "title": "2026 was the year that AI changed security forever",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "published": "2026-12-28T13:00:38+00:00",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_links": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "d6eb7784f8",
+      "title": "I’m ready to hand my inbox over to AI",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "published": "2026-12-28T13:00:00+00:00",
+      "sources": [
+        "The Verge"
+      ],
+      "source_links": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "3590cdced5",
+      "title": "The year AI broke our faith in the written world",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "published": "2026-12-28T12:30:00+00:00",
+      "sources": [
+        "The Verge"
+      ],
+      "source_links": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "16cd5c19eb",
+      "title": "The AI race to where?",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "published": "2026-12-28T12:00:00+00:00",
+      "sources": [
+        "The Verge"
+      ],
+      "source_links": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "9afe7c84d5",
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
       "source": "Wired",
-      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "published": "2026-12-27T10:30:00+00:00",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "published": "2026-12-28T11:00:00+00:00",
       "sources": [
         "Wired"
       ],
       "source_links": [
         {
           "source": "Wired",
-          "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/"
+          "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/"
         }
       ],
       "status": "unverified",
       "score": 40
+    },
+    {
+      "id": "0aef926586",
+      "title": "Carbon Removal’s New Hero? Big Oil",
+      "summary": "Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
+      "published": "2026-12-28T11:00:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "8610f211b3",
+      "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
+      "summary": "“Just because it’s a cutting-edge machine doesn’t mean it has to look that way, does it?”",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/",
+      "published": "2026-12-28T10:30:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "af5b80a12b",
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+      "published": "2026-12-28T10:00:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "fd087e0162",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "published": "2026-12-27T17:00:00+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        }
+      ],
+      "status": "unverified",
+      "score": 40
+    },
+    {
+      "id": "0426130553",
+      "title": "TV Technica: Our picks for best 2026 shows",
+      "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+      "published": "2026-12-28T12:00:05+00:00",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_links": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "9163c41b5a",
+      "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
+      "summary": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
+      "published": "2026-12-28T12:00:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "5585741358",
+      "title": "The 6 Best Laptops for Battery Life",
+      "summary": "Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/best-laptops-for-battery-life/",
+      "published": "2026-12-28T12:00:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/best-laptops-for-battery-life/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "52159a23af",
+      "title": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers",
+      "summary": "Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and packs winning surround sound.",
+      "source": "Wired",
+      "url": "https://www.wired.com/review/review-klipsch-the-sevens-ii/",
+      "published": "2026-12-28T11:30:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/review/review-klipsch-the-sevens-ii/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "cd5d408374",
+      "title": "The Best Cheap Phone Plans for Calling on a Budget",
+      "summary": "Budget phone plans are more abundant than ever. These are our top picks from AT&T, Verizon, US Mobile, and more.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/best-cheap-phone-plans/",
+      "published": "2026-12-28T10:15:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/best-cheap-phone-plans/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
+    },
+    {
+      "id": "8789851bed",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "published": "2026-12-27T22:15:00+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+        }
+      ],
+      "status": "unverified",
+      "score": 32
     },
     {
       "id": "93489eb07e",
@@ -60,90 +421,128 @@
         }
       ],
       "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "f55e55d182",
-      "title": "You’ll Need to Update Your Phone More Often Now",
-      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-      "published": "2026-12-26T10:00:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
-        }
-      ],
-      "status": "unverified",
-      "score": 40
-    },
-    {
-      "id": "ced073f05d",
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-      "source": "BBC Technology",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T00:15:05+00:00",
-      "sources": [
-        "BBC Technology"
-      ],
-      "source_links": [
-        {
-          "source": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "status": "unverified",
       "score": 32
     },
     {
-      "id": "61f43eb373",
-      "title": "China warns of global economic chaos over US chip law",
-      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "source": "BBC Technology",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T14:01:20+00:00",
+      "id": "f45bebc73a",
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+      "published": "2026-12-27T22:00:00+00:00",
       "sources": [
-        "BBC Technology"
+        "TechCrunch"
       ],
       "source_links": [
         {
-          "source": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/"
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 24
     },
     {
-      "id": "8dc1f94a31",
-      "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
-      "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/best-air-quality-monitors/",
-      "published": "2026-12-27T11:05:00+00:00",
+      "id": "748442a7bf",
+      "title": "Elizabeth Holmes has a new legal team",
+      "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+      "published": "2026-12-27T20:46:37+00:00",
       "sources": [
-        "Wired"
+        "TechCrunch"
       ],
       "source_links": [
         {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/best-air-quality-monitors/"
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/"
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 24
     },
     {
-      "id": "296cec1e72",
-      "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
-      "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
+      "id": "8e3924d5f2",
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "published": "2026-12-27T17:18:49+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+        }
+      ],
+      "status": "unverified",
+      "score": 24
+    },
+    {
+      "id": "12c81c5459",
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+      "published": "2026-12-27T16:00:00+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/"
+        }
+      ],
+      "status": "unverified",
+      "score": 24
+    },
+    {
+      "id": "1b10e462c9",
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "published": "2026-12-27T15:00:00+00:00",
+      "sources": [
+        "TechCrunch"
+      ],
+      "source_links": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/"
+        }
+      ],
+      "status": "unverified",
+      "score": 24
+    },
+    {
+      "id": "4c06e91b24",
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "published": "2026-12-27T14:00:00+00:00",
+      "sources": [
+        "The Verge"
+      ],
+      "source_links": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on"
+        }
+      ],
+      "status": "unverified",
+      "score": 24
+    },
+    {
+      "id": "26ba7f5a71",
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
       "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
       "published": "2026-12-27T11:00:00+00:00",
       "sources": [
         "Wired"
@@ -151,18 +550,18 @@
       "source_links": [
         {
           "source": "Wired",
-          "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/"
+          "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/"
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 24
     },
     {
-      "id": "b7815f729c",
-      "title": "Climate Change Is Coming for Your Cup of Coffee",
-      "summary": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
+      "id": "595c0b9089",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
       "source": "Wired",
-      "url": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
       "published": "2026-12-27T10:30:00+00:00",
       "sources": [
         "Wired"
@@ -170,30 +569,11 @@
       "source_links": [
         {
           "source": "Wired",
-          "url": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/"
+          "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/"
         }
       ],
       "status": "unverified",
-      "score": 32
-    },
-    {
-      "id": "0279b39126",
-      "title": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
-      "summary": "AT&T and Verizon are two major 5G cellular carriers, but their plans and features differ. We take a dive into both services.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/att-vs-verizon/",
-      "published": "2026-12-27T10:00:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/att-vs-verizon/"
-        }
-      ],
-      "status": "unverified",
-      "score": 32
+      "score": 24
     },
     {
       "id": "fcc49c1241",
@@ -212,7 +592,7 @@
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 24
     },
     {
       "id": "b6c3c7a589",
@@ -231,64 +611,140 @@
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 24
     },
     {
-      "id": "4c03d4b8e8",
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
+      "id": "4dd95c4eed",
+      "title": "How China’s EVs became an existential threat to the US",
+      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]",
       "source": "The Verge",
-      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "published": "2026-12-26T12:00:00+00:00",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "published": "2026-12-27T12:00:00+00:00",
       "sources": [
         "The Verge"
       ],
       "source_links": [
         {
           "source": "The Verge",
-          "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
+          "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit"
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 16
     },
     {
-      "id": "beeafe91d9",
-      "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
-      "summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
+      "id": "480fbd441c",
+      "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+      "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
       "source": "Wired",
-      "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
-      "published": "2026-12-26T12:00:00+00:00",
+      "url": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
+      "published": "2026-12-27T12:00:00+00:00",
       "sources": [
         "Wired"
       ],
       "source_links": [
         {
           "source": "Wired",
-          "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/"
+          "url": "https://www.wired.com/review/xgody-gimbal-n8-projector/"
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 16
     },
     {
-      "id": "3c1f0f27a3",
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "id": "e1aa815f5b",
+      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+      "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
       "source": "Wired",
-      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "published": "2026-12-26T10:30:00+00:00",
+      "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+      "published": "2026-12-27T11:30:00+00:00",
       "sources": [
         "Wired"
       ],
       "source_links": [
         {
           "source": "Wired",
-          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+          "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/"
         }
       ],
       "status": "unverified",
-      "score": 32
+      "score": 16
+    },
+    {
+      "id": "8dc1f94a31",
+      "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
+      "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/best-air-quality-monitors/",
+      "published": "2026-12-27T11:05:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/best-air-quality-monitors/"
+        }
+      ],
+      "status": "unverified",
+      "score": 16
+    },
+    {
+      "id": "296cec1e72",
+      "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+      "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+      "published": "2026-12-27T11:00:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/"
+        }
+      ],
+      "status": "unverified",
+      "score": 16
+    },
+    {
+      "id": "b7815f729c",
+      "title": "Climate Change Is Coming for Your Cup of Coffee",
+      "summary": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
+      "published": "2026-12-27T10:30:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/"
+        }
+      ],
+      "status": "unverified",
+      "score": 16
+    },
+    {
+      "id": "0279b39126",
+      "title": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
+      "summary": "AT&T and Verizon are two major 5G cellular carriers, but their plans and features differ. We take a dive into both services.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/att-vs-verizon/",
+      "published": "2026-12-27T10:00:00+00:00",
+      "sources": [
+        "Wired"
+      ],
+      "source_links": [
+        {
+          "source": "Wired",
+          "url": "https://www.wired.com/story/att-vs-verizon/"
+        }
+      ],
+      "status": "unverified",
+      "score": 16
     },
     {
       "id": "171a281e3d",
@@ -304,253 +760,6 @@
         {
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "bbce729578",
-      "title": "One company says Congress just gave it a green light for deep-sea mining",
-      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-      "published": "2026-12-26T13:00:00+00:00",
-      "sources": [
-        "The Verge"
-      ],
-      "source_links": [
-        {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "5d5bba0494",
-      "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
-      "summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
-      "source": "Wired",
-      "url": "https://www.wired.com/gallery/the-best-puffer-jacket/",
-      "published": "2026-12-26T11:31:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/gallery/the-best-puffer-jacket/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "b756c747ed",
-      "title": "Social Media Is Experiencing Its Big Tobacco Moment",
-      "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
-      "published": "2026-12-26T11:00:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "b1338a8141",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "published": "2026-12-25T23:25:29+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "98754361a3",
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "published": "2026-12-25T13:00:00+00:00",
-      "sources": [
-        "The Verge"
-      ],
-      "source_links": [
-        {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "50f75a3c0e",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "published": "2026-12-25T12:00:00+00:00",
-      "sources": [
-        "The Verge"
-      ],
-      "source_links": [
-        {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "aad8d02e8d",
-      "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
-      "summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
-      "published": "2026-12-25T12:00:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/"
-        }
-      ],
-      "status": "unverified",
-      "score": 24
-    },
-    {
-      "id": "0fdda59693",
-      "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
-      "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
-      "source": "Wired",
-      "url": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
-      "published": "2026-12-26T11:00:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "4701061309",
-      "title": "Prediction Markets Are Ruining Reality TV",
-      "summary": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
-      "published": "2026-12-26T11:00:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "1429b3f6b5",
-      "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
-      "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
-      "published": "2026-12-26T10:30:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "9195f0af5e",
-      "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
-      "summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/att-vs-tmobile/",
-      "published": "2026-12-26T10:00:00+00:00",
-      "sources": [
-        "Wired"
-      ],
-      "source_links": [
-        {
-          "source": "Wired",
-          "url": "https://www.wired.com/story/att-vs-tmobile/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "1348223f16",
-      "title": "A look back at the European unicorns of 2026",
-      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "published": "2026-12-25T23:45:00+00:00",
-      "sources": [
-        "TechCrunch"
-      ],
-      "source_links": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
-        }
-      ],
-      "status": "unverified",
-      "score": 16
-    },
-    {
-      "id": "78e0e7dc1b",
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
-      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "published": "2026-12-25T12:00:00+00:00",
-      "sources": [
-        "The Verge"
-      ],
-      "source_links": [
-        {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
         }
       ],
       "status": "unverified",
