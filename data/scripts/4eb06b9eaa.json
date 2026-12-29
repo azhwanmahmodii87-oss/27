@@ -1,0 +1,41 @@
+{
+  "news": {
+    "id": "4eb06b9eaa",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+    "source": "Google Blog",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "published": "2026-12-28T16:00:00+00:00",
+    "sources": [
+      "Google Blog"
+    ],
+    "source_links": [
+      {
+        "source": "Google Blog",
+        "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+      }
+    ],
+    "status": "official",
+    "score": 32
+  },
+  "title": "6 ways to stick to your 2027 resolutions with Search",
+  "scenes": [
+    {
+      "narration": "Tech news you need to know. 6 ways to stick to your 2027 resolutions with Search.",
+      "search": "futuristic technology"
+    },
+    {
+      "narration": "Animation with varying color backgrounds and \"2027\".",
+      "search": "futuristic technology"
+    },
+    {
+      "narration": "Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "search": "futuristic technology"
+    },
+    {
+      "narration": "This was announced by Google Blog.",
+      "search": "futuristic technology"
+    }
+  ],
+  "method": "template"
+}
